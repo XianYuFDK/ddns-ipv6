@@ -1,0 +1,14 @@
+[tencent_cloud]
+# 腾讯云 API 密钥
+# 请前往 https://console.cloud.tencent.com/cam/capi 获取
+secret_id = 您的SecretId
+secret_key = 您的SecretKey
+
+[dns_config]
+# 域名配置
+domain = example.com
+sub_domain = ipv6
+
+[settings]
+# 本地IP缓存文件路径
+cache_file = last_ipv6.txt
